@@ -1,16 +1,12 @@
 {
   "animeunity": {
     "full_url": "https://animeunity.cx/",
-    "time_change": "2026-11-29 02:50:29",
-    "last_status": 200,
-    "last_check": "2026-11-29T02:50:28.118Z",
-    "response_ms": 25,
+    "time_change": "2026-11-29 14:47:58",
+    "last_status": 403,
+    "last_check": "2026-11-29T14:47:54.670Z",
+    "response_ms": 18,
     "ssl_expiry": "2027-01-27",
     "history": [
-      {
-        "t": "2026-11-03T13:19:49.484Z",
-        "status": 403
-      },
       {
         "t": "2026-11-04T00:58:49.059Z",
         "status": 200
@@ -206,6 +202,10 @@
       {
         "t": "2026-11-29T02:50:28.118Z",
         "status": 200
+      },
+      {
+        "t": "2026-11-29T14:47:54.670Z",
+        "status": 403
       }
     ]
   },
@@ -386,16 +386,12 @@
   "cb01new": {
     "full_url": "https://cb01one.info/",
     "old_domain": "live",
-    "time_change": "2026-11-29 02:50:38",
-    "last_status": 200,
-    "last_check": "2026-11-29T02:50:37.382Z",
-    "response_ms": 19,
+    "time_change": "2026-11-29 14:48:10",
+    "last_status": 403,
+    "last_check": "2026-11-29T14:48:05.978Z",
+    "response_ms": 16,
     "ssl_expiry": "2027-01-02",
     "history": [
-      {
-        "t": "2026-09-27T20:15:32.838Z",
-        "status": 403
-      },
       {
         "t": "2026-09-27T20:30:34.439Z",
         "status": 200
@@ -591,6 +587,10 @@
       {
         "t": "2026-11-29T02:50:37.382Z",
         "status": 200
+      },
+      {
+        "t": "2026-11-29T14:48:05.978Z",
+        "status": 403
       }
     ]
   },
