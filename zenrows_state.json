@@ -1,12 +1,12 @@
 {
-  "month": "2026-11",
-  "credits": 835,
+  "month": "2026-12",
+  "credits": 31,
   "last_run": {
-    "animeunity": "2026-11-30",
-    "guardoseries": "2026-11-30",
-    "streamingcommunity": "2026-11-29",
-    "cb01new": "2026-11-30",
-    "mappl": "2026-11-29",
-    "eurostreaming": "2026-11-29"
+    "animeunity": "2026-12-01",
+    "cb01new": "2026-12-01",
+    "streamingcommunity": "2026-12-01",
+    "guardoseries": "2026-12-01",
+    "eurostreaming": "2026-12-01",
+    "mappl": "2026-12-01"
   }
 }
