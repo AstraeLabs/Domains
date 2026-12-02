@@ -384,12 +384,12 @@
     ]
   },
   "cb01new": {
-    "full_url": "https://cb01one.info/",
+    "full_url": "https://cb01one.club/",
     "old_domain": "live",
-    "time_change": "2026-12-01 08:13:23",
+    "time_change": "2026-12-02 06:23:51",
     "last_status": 200,
-    "last_check": "2026-12-01T08:13:21.802Z",
-    "response_ms": 38,
+    "last_check": "2026-12-02T06:23:49.041Z",
+    "response_ms": 58,
     "ssl_expiry": "2027-01-02",
     "history": [
       {
@@ -919,12 +919,12 @@
     ]
   },
   "eurostreaming": {
-    "full_url": "https://eurostream.beer/",
-    "time_change": "2026-11-27 15:53:19",
+    "full_url": "https://eurostream.site/",
+    "time_change": "2026-12-02 06:24:08",
     "last_status": 200,
-    "last_check": "2026-11-27T15:53:19.492Z",
-    "response_ms": 754,
-    "ssl_expiry": "2027-02-01",
+    "last_check": "2026-12-02T06:24:08.365Z",
+    "response_ms": 781,
+    "ssl_expiry": "2027-02-26",
     "history": [
       {
         "t": "2026-09-02T11:46:35.764Z",
