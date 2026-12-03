@@ -384,13 +384,13 @@
     ]
   },
   "cb01new": {
-    "full_url": "https://cb01one.club/",
+    "full_url": "https://cb01one.pro/",
     "old_domain": "live",
-    "time_change": "2026-12-02 06:23:51",
+    "time_change": "2026-12-03 08:32:41",
     "last_status": 200,
-    "last_check": "2026-12-02T06:23:49.041Z",
-    "response_ms": 58,
-    "ssl_expiry": "2027-01-02",
+    "last_check": "2026-12-03T08:32:40.313Z",
+    "response_ms": 62,
+    "ssl_expiry": "2027-03-02",
     "history": [
       {
         "t": "2026-09-27T22:45:27.085Z",
