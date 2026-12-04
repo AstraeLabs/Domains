@@ -384,18 +384,14 @@
     ]
   },
   "cb01new": {
-    "full_url": "https://cb01one.pro/",
+    "full_url": "https://cb01one.top/",
     "old_domain": "live",
-    "time_change": "2026-12-04 15:36:01",
-    "last_status": 403,
-    "last_check": "2026-12-04T15:35:57.916Z",
-    "response_ms": 36,
-    "ssl_expiry": "2027-03-02",
+    "time_change": "2026-12-04 22:55:40",
+    "last_status": 200,
+    "last_check": "2026-12-04T22:55:39.233Z",
+    "response_ms": 7,
+    "ssl_expiry": "2027-03-03",
     "history": [
-      {
-        "t": "2026-09-27T23:00:37.998Z",
-        "status": 200
-      },
       {
         "t": "2026-09-28T06:30:34.834Z",
         "status": 403
@@ -591,6 +587,10 @@
       {
         "t": "2026-12-04T15:35:57.916Z",
         "status": 403
+      },
+      {
+        "t": "2026-12-04T22:55:39.233Z",
+        "status": 200
       }
     ]
   },
