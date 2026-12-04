@@ -919,12 +919,12 @@
     ]
   },
   "eurostreaming": {
-    "full_url": "https://eurostream.site/",
-    "time_change": "2026-12-02 06:24:08",
+    "full_url": "https://eurostream.buzz/",
+    "time_change": "2026-12-04 06:56:22",
     "last_status": 200,
-    "last_check": "2026-12-02T06:24:08.365Z",
-    "response_ms": 781,
-    "ssl_expiry": "2027-02-26",
+    "last_check": "2026-12-04T06:56:22.606Z",
+    "response_ms": 771,
+    "ssl_expiry": "2027-03-03",
     "history": [
       {
         "t": "2026-09-02T11:46:35.764Z",
