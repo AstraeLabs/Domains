@@ -1,16 +1,12 @@
 {
   "animeunity": {
     "full_url": "https://animeunity.cv/",
-    "time_change": "2026-12-07 17:57:41",
-    "last_status": 403,
-    "last_check": "2026-12-07T17:57:37.793Z",
-    "response_ms": 36,
+    "time_change": "2026-12-08 05:58:03",
+    "last_status": 200,
+    "last_check": "2026-12-08T05:58:02.372Z",
+    "response_ms": 21,
     "ssl_expiry": "2027-02-28",
     "history": [
-      {
-        "t": "2026-11-08T00:58:52.138Z",
-        "status": 200
-      },
       {
         "t": "2026-11-08T12:29:56.842Z",
         "status": 403
@@ -206,6 +202,10 @@
       {
         "t": "2026-12-07T17:57:37.793Z",
         "status": 403
+      },
+      {
+        "t": "2026-12-08T05:58:02.372Z",
+        "status": 200
       }
     ]
   },
