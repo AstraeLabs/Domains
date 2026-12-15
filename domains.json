@@ -384,12 +384,12 @@
     ]
   },
   "cb01new": {
-    "full_url": "https://cb01one.site/",
+    "full_url": "https://cb01one.website/",
     "old_domain": "live",
-    "time_change": "2026-12-14 09:17:27",
+    "time_change": "2026-12-15 07:13:05",
     "last_status": 200,
-    "last_check": "2026-12-14T09:17:19.957Z",
-    "response_ms": 16,
+    "last_check": "2026-12-15T07:13:04.563Z",
+    "response_ms": 29,
     "ssl_expiry": "2027-03-03",
     "history": [
       {
@@ -595,11 +595,11 @@
     ]
   },
   "streamingcommunity": {
-    "full_url": "https://streamingcommunityz.place/",
-    "time_change": "2026-12-08 17:42:51",
+    "full_url": "https://streamingcommunityz.sarl/",
+    "time_change": "2026-12-15 07:13:07",
     "last_status": 200,
-    "last_check": "2026-12-08T17:42:51.390Z",
-    "response_ms": 374,
+    "last_check": "2026-12-15T07:13:07.738Z",
+    "response_ms": 606,
     "ssl_expiry": "2027-02-21",
     "history": [
       {
