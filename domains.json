@@ -595,12 +595,12 @@
     ]
   },
   "streamingcommunity": {
-    "full_url": "https://streamingcommunityz.sarl/",
-    "time_change": "2026-12-15 07:13:07",
+    "full_url": "https://streamingcommunityz.meme/",
+    "time_change": "2026-12-16 03:21:28",
     "last_status": 200,
-    "last_check": "2026-12-15T07:13:07.738Z",
-    "response_ms": 606,
-    "ssl_expiry": "2027-02-21",
+    "last_check": "2026-12-16T03:21:27.994Z",
+    "response_ms": 515,
+    "ssl_expiry": "2027-03-15",
     "history": [
       {
         "t": "2026-06-30T22:46:38.189Z",
