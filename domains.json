@@ -595,12 +595,12 @@
     ]
   },
   "streamingcommunity": {
-    "full_url": "https://streamingcommunityz.eat/",
-    "time_change": "2026-12-16 23:18:18",
+    "full_url": "https://streamingcommunityz.ing/",
+    "time_change": "2026-12-17 18:10:11",
     "last_status": 200,
-    "last_check": "2026-12-16T23:18:18.864Z",
-    "response_ms": 473,
-    "ssl_expiry": "2027-03-15",
+    "last_check": "2026-12-17T18:10:09.769Z",
+    "response_ms": 57,
+    "ssl_expiry": "2027-03-16",
     "history": [
       {
         "t": "2026-06-30T22:46:38.189Z",
