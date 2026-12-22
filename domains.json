@@ -596,16 +596,12 @@
   },
   "streamingcommunity": {
     "full_url": "https://streamingcommunityz.gratis/",
-    "time_change": "2026-12-21 21:54:38",
-    "last_status": 200,
-    "last_check": "2026-12-21T21:54:38.041Z",
-    "response_ms": 837,
+    "time_change": "2026-12-22 20:07:17",
+    "last_status": 403,
+    "last_check": "2026-12-22T20:07:14.100Z",
+    "response_ms": 94,
     "ssl_expiry": "2027-03-18",
     "history": [
-      {
-        "t": "2026-06-30T22:46:38.189Z",
-        "status": -1
-      },
       {
         "t": "2026-06-30T23:01:15.391Z",
         "status": 200
@@ -801,6 +797,10 @@
       {
         "t": "2026-10-24T01:03:59.139Z",
         "status": 200
+      },
+      {
+        "t": "2026-12-22T20:07:14.100Z",
+        "status": 403
       }
     ]
   },
@@ -1130,16 +1130,12 @@
   },
   "mappl": {
     "full_url": "https://mapple.fun/",
-    "time_change": "2026-10-06 13:31:31",
-    "last_status": 200,
-    "last_check": "2026-11-15T19:30:36.022Z",
-    "response_ms": 268,
+    "time_change": "2026-12-22 20:07:39",
+    "last_status": 403,
+    "last_check": "2026-12-22T20:07:35.985Z",
+    "response_ms": 95,
     "ssl_expiry": "2027-02-13",
     "history": [
-      {
-        "t": "2026-09-17T19:18:56.909Z",
-        "status": -1
-      },
       {
         "t": "2026-09-17T19:30:45.346Z",
         "status": 200
@@ -1335,6 +1331,10 @@
       {
         "t": "2026-10-06T13:31:31.618Z",
         "status": 200
+      },
+      {
+        "t": "2026-12-22T20:07:35.985Z",
+        "status": 403
       }
     ]
   },
