@@ -384,18 +384,14 @@
     ]
   },
   "cb01new": {
-    "full_url": "https://cb01one.today/",
+    "full_url": "https://cb01one.life/",
     "old_domain": "live",
-    "time_change": "2026-12-23 12:55:09",
-    "last_status": 403,
-    "last_check": "2026-12-23T12:55:05.084Z",
-    "response_ms": 27,
-    "ssl_expiry": "2027-03-03",
+    "time_change": "2026-12-23 19:25:00",
+    "last_status": 200,
+    "last_check": "2026-12-23T19:24:58.531Z",
+    "response_ms": 58,
+    "ssl_expiry": "2027-03-02",
     "history": [
-      {
-        "t": "2026-11-19T22:33:57.140Z",
-        "status": 200
-      },
       {
         "t": "2026-11-20T14:39:32.068Z",
         "status": 403
@@ -591,6 +587,10 @@
       {
         "t": "2026-12-23T12:55:05.084Z",
         "status": 403
+      },
+      {
+        "t": "2026-12-23T19:24:58.531Z",
+        "status": 200
       }
     ]
   },
@@ -920,16 +920,12 @@
   },
   "eurostreaming": {
     "full_url": "https://eurostream.buzz/",
-    "time_change": "2026-12-04 06:56:22",
-    "last_status": 200,
-    "last_check": "2026-12-04T06:56:22.606Z",
-    "response_ms": 771,
+    "time_change": "2026-12-23 19:25:25",
+    "last_status": 403,
+    "last_check": "2026-12-23T19:25:21.364Z",
+    "response_ms": 129,
     "ssl_expiry": "2027-03-03",
     "history": [
-      {
-        "t": "2026-09-02T11:46:35.764Z",
-        "status": 200
-      },
       {
         "t": "2026-09-04T11:31:37.621Z",
         "status": -1
@@ -1125,6 +1121,10 @@
       {
         "t": "2026-10-21T22:56:18.921Z",
         "status": 200
+      },
+      {
+        "t": "2026-12-23T19:25:21.364Z",
+        "status": 403
       }
     ]
   },
