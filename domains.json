@@ -1,16 +1,12 @@
 {
   "animeunity": {
     "full_url": "https://animeunity.cv/",
-    "time_change": "2026-12-23 12:54:57",
-    "last_status": 403,
-    "last_check": "2026-12-23T12:54:53.471Z",
-    "response_ms": 19,
+    "time_change": "2026-12-23 23:54:51",
+    "last_status": 200,
+    "last_check": "2026-12-23T23:54:50.743Z",
+    "response_ms": 23,
     "ssl_expiry": "2027-02-28",
     "history": [
-      {
-        "t": "2026-11-21T03:39:12.950Z",
-        "status": 200
-      },
       {
         "t": "2026-11-21T13:56:09.416Z",
         "status": 403
@@ -206,6 +202,10 @@
       {
         "t": "2026-12-23T12:54:53.471Z",
         "status": 403
+      },
+      {
+        "t": "2026-12-23T23:54:50.743Z",
+        "status": 200
       }
     ]
   },
@@ -920,16 +920,12 @@
   },
   "eurostreaming": {
     "full_url": "https://eurostream.buzz/",
-    "time_change": "2026-12-23 19:25:25",
-    "last_status": 403,
-    "last_check": "2026-12-23T19:25:21.364Z",
-    "response_ms": 129,
+    "time_change": "2026-12-23 23:55:15",
+    "last_status": 200,
+    "last_check": "2026-12-23T23:55:15.970Z",
+    "response_ms": 715,
     "ssl_expiry": "2027-03-03",
     "history": [
-      {
-        "t": "2026-09-04T11:31:37.621Z",
-        "status": -1
-      },
       {
         "t": "2026-09-04T11:46:11.427Z",
         "status": 200
@@ -1125,6 +1121,10 @@
       {
         "t": "2026-12-23T19:25:21.364Z",
         "status": 403
+      },
+      {
+        "t": "2026-12-23T23:55:15.970Z",
+        "status": 200
       }
     ]
   },
