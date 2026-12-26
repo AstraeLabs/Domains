@@ -1,16 +1,12 @@
 {
   "animeunity": {
     "full_url": "https://animeunity.cv/",
-    "time_change": "2026-12-25 23:38:17",
-    "last_status": 200,
-    "last_check": "2026-12-25T23:38:16.879Z",
-    "response_ms": 27,
+    "time_change": "2026-12-26 12:10:34",
+    "last_status": 403,
+    "last_check": "2026-12-26T12:10:30.789Z",
+    "response_ms": 47,
     "ssl_expiry": "2027-02-28",
     "history": [
-      {
-        "t": "2026-11-23T16:55:09.663Z",
-        "status": 403
-      },
       {
         "t": "2026-11-24T03:06:56.785Z",
         "status": 200
@@ -206,6 +202,10 @@
       {
         "t": "2026-12-25T23:38:16.879Z",
         "status": 200
+      },
+      {
+        "t": "2026-12-26T12:10:30.789Z",
+        "status": 403
       }
     ]
   },
@@ -386,16 +386,12 @@
   "cb01new": {
     "full_url": "https://cb01one.world/",
     "old_domain": "live",
-    "time_change": "2026-12-25 19:08:24",
-    "last_status": 200,
-    "last_check": "2026-12-25T19:08:23.086Z",
-    "response_ms": 29,
+    "time_change": "2026-12-26 12:10:46",
+    "last_status": 403,
+    "last_check": "2026-12-26T12:10:42.635Z",
+    "response_ms": 41,
     "ssl_expiry": "2027-03-03",
     "history": [
-      {
-        "t": "2026-11-22T13:50:12.693Z",
-        "status": 403
-      },
       {
         "t": "2026-11-23T01:16:12.572Z",
         "status": 200
@@ -591,15 +587,19 @@
       {
         "t": "2026-12-25T19:08:23.086Z",
         "status": 200
+      },
+      {
+        "t": "2026-12-26T12:10:42.635Z",
+        "status": 403
       }
     ]
   },
   "streamingcommunity": {
-    "full_url": "https://streamingcommunityz.prof/",
-    "time_change": "2026-12-25 19:08:26",
+    "full_url": "https://streamingcommunityz.how/",
+    "time_change": "2026-12-26 12:10:49",
     "last_status": 200,
-    "last_check": "2026-12-25T19:08:26.361Z",
-    "response_ms": 366,
+    "last_check": "2026-12-26T12:10:49.113Z",
+    "response_ms": 633,
     "ssl_expiry": "2027-03-25",
     "history": [
       {
