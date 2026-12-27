@@ -595,12 +595,12 @@
     ]
   },
   "streamingcommunity": {
-    "full_url": "https://streamingcommunityz.phd/",
-    "time_change": "2026-12-26 17:54:02",
+    "full_url": "https://streamingcommunityz.giving/",
+    "time_change": "2026-12-27 18:18:37",
     "last_status": 200,
-    "last_check": "2026-12-26T17:54:01.033Z",
-    "response_ms": 30,
-    "ssl_expiry": "2027-03-25",
+    "last_check": "2026-12-27T18:18:37.617Z",
+    "response_ms": 574,
+    "ssl_expiry": "2027-03-26",
     "history": [
       {
         "t": "2026-07-01T22:01:46.252Z",
