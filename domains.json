@@ -386,16 +386,12 @@
   "cb01new": {
     "full_url": "https://cb01one.world/",
     "old_domain": "live",
-    "time_change": "2026-12-29 00:22:31",
-    "last_status": 200,
-    "last_check": "2026-12-29T00:22:30.665Z",
-    "response_ms": 38,
+    "time_change": "2026-12-29 14:17:07",
+    "last_status": 403,
+    "last_check": "2026-12-29T14:17:03.633Z",
+    "response_ms": 43,
     "ssl_expiry": "2027-03-03",
     "history": [
-      {
-        "t": "2026-11-26T16:04:31.633Z",
-        "status": 403
-      },
       {
         "t": "2026-11-27T00:54:29.948Z",
         "status": 200
@@ -591,6 +587,10 @@
       {
         "t": "2026-12-29T00:22:30.665Z",
         "status": 200
+      },
+      {
+        "t": "2026-12-29T14:17:03.633Z",
+        "status": 403
       }
     ]
   },
@@ -1342,9 +1342,9 @@
     "full_url": "https://loonex.eu/",
     "last_status": 200,
     "time_change": "2026-10-30 09:07:22",
-    "last_check": "2026-11-27T00:54:52.676Z",
-    "response_ms": 703,
-    "ssl_expiry": "2027-02-24",
+    "last_check": "2026-12-29T14:17:28.225Z",
+    "response_ms": 592,
+    "ssl_expiry": "2027-02-27",
     "history": [
       {
         "t": "2026-10-30T09:07:22.080Z",
