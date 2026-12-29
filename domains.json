@@ -386,16 +386,12 @@
   "cb01new": {
     "full_url": "https://cb01one.world/",
     "old_domain": "live",
-    "time_change": "2026-12-28 15:12:01",
-    "last_status": 403,
-    "last_check": "2026-12-28T15:11:57.560Z",
-    "response_ms": 24,
+    "time_change": "2026-12-29 00:22:31",
+    "last_status": 200,
+    "last_check": "2026-12-29T00:22:30.665Z",
+    "response_ms": 38,
     "ssl_expiry": "2027-03-03",
     "history": [
-      {
-        "t": "2026-11-25T01:12:28.612Z",
-        "status": 200
-      },
       {
         "t": "2026-11-26T16:04:31.633Z",
         "status": 403
@@ -591,6 +587,10 @@
       {
         "t": "2026-12-28T15:11:57.560Z",
         "status": 403
+      },
+      {
+        "t": "2026-12-29T00:22:30.665Z",
+        "status": 200
       }
     ]
   },
