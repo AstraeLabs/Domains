@@ -386,16 +386,12 @@
   "cb01new": {
     "full_url": "https://cb01one.world/",
     "old_domain": "live",
-    "time_change": "2026-12-30 13:27:21",
-    "last_status": 403,
-    "last_check": "2026-12-30T13:27:18.034Z",
-    "response_ms": 12,
+    "time_change": "2026-12-30 23:46:38",
+    "last_status": 200,
+    "last_check": "2026-12-30T23:46:37.395Z",
+    "response_ms": 19,
     "ssl_expiry": "2027-03-03",
     "history": [
-      {
-        "t": "2026-11-27T23:51:04.900Z",
-        "status": 200
-      },
       {
         "t": "2026-11-28T14:47:47.071Z",
         "status": 403
@@ -591,15 +587,19 @@
       {
         "t": "2026-12-30T13:27:18.034Z",
         "status": 403
+      },
+      {
+        "t": "2026-12-30T23:46:37.395Z",
+        "status": 200
       }
     ]
   },
   "streamingcommunity": {
-    "full_url": "https://streamingcommunityz.services/",
-    "time_change": "2026-12-29 21:40:22",
+    "full_url": "https://streamingcommunityz.tours/",
+    "time_change": "2026-12-30 23:46:45",
     "last_status": 200,
-    "last_check": "2026-12-29T21:40:22.700Z",
-    "response_ms": 608,
+    "last_check": "2026-12-30T23:46:43.962Z",
+    "response_ms": 27,
     "ssl_expiry": "2027-03-28",
     "history": [
       {
