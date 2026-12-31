@@ -1,16 +1,12 @@
 {
   "animeunity": {
     "full_url": "https://animeunity.cv/",
-    "time_change": "2026-12-26 21:14:27",
-    "last_status": 200,
-    "last_check": "2026-12-26T21:14:27.197Z",
-    "response_ms": 560,
+    "time_change": "2026-12-31 01:27:20",
+    "last_status": 403,
+    "last_check": "2026-12-31T01:27:15.866Z",
+    "response_ms": 40,
     "ssl_expiry": "2027-02-28",
     "history": [
-      {
-        "t": "2026-11-24T16:45:04.256Z",
-        "status": 403
-      },
       {
         "t": "2026-11-25T01:12:20.169Z",
         "status": 200
@@ -206,6 +202,10 @@
       {
         "t": "2026-12-26T21:14:27.197Z",
         "status": 200
+      },
+      {
+        "t": "2026-12-31T01:27:15.866Z",
+        "status": 403
       }
     ]
   },
@@ -386,16 +386,12 @@
   "cb01new": {
     "full_url": "https://cb01one.world/",
     "old_domain": "live",
-    "time_change": "2026-12-30 23:46:38",
-    "last_status": 200,
-    "last_check": "2026-12-30T23:46:37.395Z",
-    "response_ms": 19,
+    "time_change": "2026-12-31 01:27:32",
+    "last_status": 403,
+    "last_check": "2026-12-31T01:27:28.269Z",
+    "response_ms": 38,
     "ssl_expiry": "2027-03-03",
     "history": [
-      {
-        "t": "2026-11-28T14:47:47.071Z",
-        "status": 403
-      },
       {
         "t": "2026-11-29T02:50:37.382Z",
         "status": 200
@@ -591,21 +587,21 @@
       {
         "t": "2026-12-30T23:46:37.395Z",
         "status": 200
+      },
+      {
+        "t": "2026-12-31T01:27:28.269Z",
+        "status": 403
       }
     ]
   },
   "streamingcommunity": {
     "full_url": "https://streamingcommunityz.tours/",
-    "time_change": "2026-12-30 23:46:45",
-    "last_status": 200,
-    "last_check": "2026-12-30T23:46:43.962Z",
-    "response_ms": 27,
+    "time_change": "2026-12-31 01:27:41",
+    "last_status": 403,
+    "last_check": "2026-12-31T01:27:37.974Z",
+    "response_ms": 32,
     "ssl_expiry": "2027-03-28",
     "history": [
-      {
-        "t": "2026-07-01T22:01:46.252Z",
-        "status": 522
-      },
       {
         "t": "2026-07-01T22:31:10.308Z",
         "status": 200
@@ -801,6 +797,10 @@
       {
         "t": "2026-12-23T00:54:59.328Z",
         "status": 200
+      },
+      {
+        "t": "2026-12-31T01:27:37.974Z",
+        "status": 403
       }
     ]
   },
@@ -920,16 +920,12 @@
   },
   "eurostreaming": {
     "full_url": "https://eurostream.buzz/",
-    "time_change": "2026-12-23 23:55:15",
-    "last_status": 200,
-    "last_check": "2026-12-23T23:55:15.970Z",
-    "response_ms": 715,
+    "time_change": "2026-12-31 01:28:00",
+    "last_status": 403,
+    "last_check": "2026-12-31T01:27:56.319Z",
+    "response_ms": 19,
     "ssl_expiry": "2027-03-03",
     "history": [
-      {
-        "t": "2026-09-04T11:46:11.427Z",
-        "status": 200
-      },
       {
         "t": "2026-09-08T10:31:49.966Z",
         "status": 522
@@ -1125,21 +1121,21 @@
       {
         "t": "2026-12-23T23:55:15.970Z",
         "status": 200
+      },
+      {
+        "t": "2026-12-31T01:27:56.319Z",
+        "status": 403
       }
     ]
   },
   "mappl": {
     "full_url": "https://mapple.fun/",
-    "time_change": "2026-12-23 00:55:23",
-    "last_status": 200,
-    "last_check": "2026-12-23T00:55:22.521Z",
-    "response_ms": 48,
+    "time_change": "2026-12-31 01:28:09",
+    "last_status": 403,
+    "last_check": "2026-12-31T01:28:05.856Z",
+    "response_ms": 42,
     "ssl_expiry": "2027-02-13",
     "history": [
-      {
-        "t": "2026-09-17T21:01:01.860Z",
-        "status": -1
-      },
       {
         "t": "2026-09-17T21:15:46.999Z",
         "status": 200
@@ -1335,6 +1331,10 @@
       {
         "t": "2026-12-23T00:55:22.521Z",
         "status": 200
+      },
+      {
+        "t": "2026-12-31T01:28:05.856Z",
+        "status": 403
       }
     ]
   },
