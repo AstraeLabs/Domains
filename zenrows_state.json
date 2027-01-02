@@ -1,8 +1,8 @@
 {
   "month": "2027-01",
-  "credits": 27,
+  "credits": 54,
   "last_run": {
-    "cb01new": "2027-01-01",
-    "guardoseries": "2027-01-01"
+    "cb01new": "2027-01-02",
+    "guardoseries": "2027-01-02"
   }
 }
